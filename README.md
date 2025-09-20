@@ -1,0 +1,1 @@
+This repository holds educational materials on mental health and grief support.
